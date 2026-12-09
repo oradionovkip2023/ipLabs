@@ -141,14 +141,14 @@ section h2 {
     border-radius: 5px;
     font-weight: bold;
     cursor: pointer;
-    animation: pulse 2s infinite;
+    animation: sixseven 2s infinite;
 }
 
 #subscribe button:hover {
     background-color: #0654b3;
 }
 
-@keyframes pulse {
+@keyframes sixseven {
     0% {
         transform: scale(1);
     }
