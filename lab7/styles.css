@@ -1,3 +1,8 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
 #featured_container {
     background-color: #bbbbbb;
     display: flex;
