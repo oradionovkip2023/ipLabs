@@ -3,6 +3,9 @@
     margin: 0;
     padding: 0;
 }
+body {
+    font-family: 'Roboto', sans-serif;
+}
 .featured {
     background-color: #bbbbbb;
     width: 100%;
@@ -42,9 +45,8 @@
 
 .featured-card h2 span {
     color: #ffffff;
-    padding: 4px 8px;
+    padding: 3px;
     line-height: 1.4;
-    font-family: 'Roboto', sans-serif;
     font-style: normal;
     font-weight: normal;
     background: #252775;
