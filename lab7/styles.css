@@ -6,7 +6,7 @@
 body {
     font-family: 'Roboto', sans-serif;
 }
-.featured {
+header {
     background-color: #bbbbbb;
     width: 100%;
     padding: 30px 0;
@@ -53,19 +53,19 @@ body {
     transition: background 2s ease-out;
 }
 
-.news {
+main {
     width: 100%;
     max-width: 1140px;
     margin: 0 auto;
     padding: 0 15px;
 }
 
-.news h2 {
+main h2 {
     text-align: center;
     margin-bottom: 25px;
 }
 
-.news h2 a {
+main h2 a {
     text-decoration: none;
     color: #2a285c;
     font-size: 1.8rem;
