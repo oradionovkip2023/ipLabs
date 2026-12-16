@@ -164,6 +164,7 @@ main .news-card {
 main .news-card .news-img {
   position: relative;
   width: 100%;
+  border-bottom: 2px solid #757575;
 }
 main .news-card .news-img img {
   width: 100%;
