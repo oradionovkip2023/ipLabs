@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Практична 4 — Управління курсами</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="main.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="#home">Навчальний простір</a>
+        <nav aria-label="Головна навігація">
+            <a href="#courses">Курси</a>
+            <a href="#manage">Управління</a>
+            <a href="#students">Студенти</a>
+        </nav>
+    </header>
+
+    <main id="home">''
+        <section class="intro">
+            <p class="eyebrow">Практична робота 4</p>
+            <h1>Управління курсами</h1>
+            <p>Об’єктна модель курсів, викладачів і студентів із прототипним наслідуванням.</p>
+            <div class="summary" aria-label="Поточна кількість об'єктів">
+                <div><strong id="course-count">0</strong><span>курсів</span></div>
+                <div><strong id="teacher-count">0</strong><span>викладачів</span></div>
+                <div><strong id="student-count">0</strong><span>студентів</span></div>
+            </div>
+        </section>
+
+        <section id="courses" class="section">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">Навчальна програма</p>
+                    <h2>Курси</h2>
+                </div>
+                <span class="section-note">Натисніть «Переглянути», щоб показати студентів курсу</span>
+            </div>
+            <div id="course-list" class="course-grid" aria-live="polite"></div>
+        </section>
+
+        <section id="manage" class="section">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">Керування даними</p>
+                    <h2>Додати до навчання</h2>
+                </div>
+            </div>
+            <div class="forms-grid">
+                <form id="enrollment-form" class="form-card">
+                    <h3>Записати студента</h3>
+                    <label for="enrollment-student">Студент</label>
+                    <select id="enrollment-student" required></select>
+                    <label for="enrollment-course">Курс</label>
+                    <select id="enrollment-course" required></select>
+                    <button type="submit">Додати студента</button>
+                </form>
+
+                <form id="course-form" class="form-card">
+                    <h3>Створити курс</h3>
+                    <label for="course-name">Назва курсу</label>
+                    <input id="course-name" name="courseName" type="text" placeholder="Наприклад, Основи дизайну" required>
+                    <label for="course-teacher">Викладач</label>
+                    <select id="course-teacher" required></select>
+                    <button type="submit">Створити курс</button>
+                </form>
+            </div>
+            <p id="status-message" class="status-message" role="status" aria-live="polite"></p>
+        </section>
+
+        <section id="students" class="section">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">Учасники</p>
+                    <h2>Студенти</h2>
+                </div>
+            </div>
+            <div id="student-list" class="student-grid" aria-live="polite"></div>
+            <div id="student-courses" class="student-courses" aria-live="polite">
+                Оберіть студента, щоб переглянути його курси.
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Практична робота 4 · Модель управління курсами</p>
+    </footer>
+</body>
+</html>
